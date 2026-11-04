@@ -1,0 +1,9 @@
+data/
+output/
+
+venv/
+__pycache__/
+
+.vscode/
+.DS_Store
+Thumbs.db
