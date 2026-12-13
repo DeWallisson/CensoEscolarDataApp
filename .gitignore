@@ -1,8 +1,6 @@
-data/
-output/
-
 venv/
 __pycache__/
+node_modules/
 
 .vscode/
 .DS_Store
